@@ -1,12 +1,6 @@
 # Hi, I'm Divya Dharshini K 👋
 
-🌱 I’m a 4th year B.Tech student in Artificial Intelligence and Machine Learning at SRM Institute of Science and Technology
-👨‍💻 I’m passionate about building AI-powered applications and full-stack projects
-🤝 I’m looking to collaborate on AI, Machine Learning, and innovative real-world tech projects
-🚀 I’m currently learning advanced Machine Learning, Deep Learning, and Generative AI
-💬 Ask me about AI, MERN stack, Full-Stack Development, and project building
-⚡ Fun fact: I love turning ideas into real working products through code
-
+🌱 I’m a 4th year B.Tech student in Artificial Intelligence and Machine Learning at SRM Institute of Science and Technology  <br>👨‍💻 I’m passionate about building AI-powered applications and full-stack projects  <br>🤝 I’m looking to collaborate on AI, Machine Learning, and innovative real-world tech projects  <br>🚀 I’m currently learning advanced Machine Learning, Deep Learning, and Generative AI  <br>💬 Ask me about AI, MERN stack, Full-Stack Development, and project building  <br>⚡ Fun fact: I love turning ideas into real working products through code<br>
 ## 🌐 Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/divyadhars1909)
